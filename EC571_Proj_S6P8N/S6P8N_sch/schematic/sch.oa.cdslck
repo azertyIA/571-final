@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      ajc
+HostName                       scc-wl2.scc.bu.edu
+ProcessIdentifier              82623
+ProcessCreationTime_UTC        1796500808
+ProcessCreationTime_Readable   Sat Dec  5 15:00:08 2026 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /usr4/ec571/ajc/EC571/FreePDK45/EC571_Proj_S6P8N/S6P8N_sch/schematic/sch.oa.cdslck
+TimeEditLocked                 Sat Dec  5 15:03:30 2026 EST
